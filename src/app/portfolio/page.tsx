@@ -8,20 +8,20 @@ import { Button } from '~/components/ui/button'
 import { cn } from '~/utils/cn'
 
 export const metadata = {
-  title: 'Portfolio',
+  title: { absolute: 'Portfolio — Patricia Bayona · Senior Product Manager' },
   description:
-    'Portfolio of Patricia Bayona Bultó — Product Manager and UX Lead with 10+ years building digital products from 0 to 1. Formerly VP of UX at LINK Mobility and Co-Founder at Alqua.',
+    "Portfolio of Patricia Bayona Bultó — Senior Product Manager who takes B2B products from zero to scale. Built LINK Mobility's MyLINK portal (25,700+ users, 6 markets) and co-founded Alqua (2M€+ raised).",
   openGraph: {
-    title: 'Patricia Bayona — Product Manager & UX Lead',
+    title: 'Portfolio — Patricia Bayona · Senior Product Manager',
     description:
-      'Portfolio of Patricia Bayona Bultó — Product Manager and UX Lead with 10+ years building digital products from 0 to 1.',
+      "Portfolio of Patricia Bayona Bultó — Senior Product Manager who takes B2B products from zero to scale. Built LINK Mobility's MyLINK portal (25,700+ users, 6 markets) and co-founded Alqua (2M€+ raised).",
     images: [{ url: '/portfolio/opengraph-image', width: 1200, height: 630, alt: 'Patricia Bayona — Portfolio' }],
   },
   twitter: {
     card: 'summary_large_image' as const,
-    title: 'Patricia Bayona — Product Manager & UX Lead',
+    title: 'Portfolio — Patricia Bayona · Senior Product Manager',
     description:
-      'Portfolio of Patricia Bayona Bultó — Product Manager and UX Lead with 10+ years building digital products from 0 to 1.',
+      "Portfolio of Patricia Bayona Bultó — Senior Product Manager who takes B2B products from zero to scale. Built LINK Mobility's MyLINK portal (25,700+ users, 6 markets) and co-founded Alqua (2M€+ raised).",
     images: ['/portfolio/opengraph-image'],
   },
 }
@@ -121,8 +121,7 @@ export default function PortfolioPage(): ReactElement {
 
           {/* Title */}
           <h1 className="font-serif font-medium leading-[1.02] tracking-[-0.025em] mb-6 animate-fade-up [animation-delay:320ms] text-fluid-lg">
-            Building product<br />
-            systems from scratch —<br />
+            I take B2B products<br />
             <span
               className="italic"
               style={{
@@ -134,7 +133,7 @@ export default function PortfolioPage(): ReactElement {
                 animation: 'case-grad-pan 8s ease-in-out infinite',
               }}
             >
-              with a founder&apos;s instinct.
+              from zero to scale.
             </span>
           </h1>
 
@@ -148,7 +147,7 @@ export default function PortfolioPage(): ReactElement {
 
           {/* Tags */}
           <div className="flex flex-wrap gap-2 mb-8 animate-fade-up [animation-delay:560ms]">
-            {['Product Strategy', 'UX Leadership', 'Go-to-Market', '0 → 1 Builder', 'Remote · Europe'].map((tag) => (
+            {['Senior Product Manager', 'B2B Platforms', 'UX & AI', '0 → 1 Builder', 'LINK Mobility', 'Alqua', 'Remote · Europe', 'ESSEC · ICADE'].map((tag) => (
               <span key={tag} className="text-2xs font-semibold tracking-[0.06em] uppercase text-ink-secondary border border-border bg-white/70 px-2.5 py-1 rounded">
                 {tag}
               </span>
@@ -167,7 +166,7 @@ export default function PortfolioPage(): ReactElement {
               </svg>
             </Link>
             <a
-              href="/downloads/cv_patricia_bayona_en.pdf"
+              href="/downloads/CV_Patricia_Bayona_Senior_PM.pdf"
               download
               className="inline-flex items-center gap-2 px-5 py-3 rounded-full text-ink bg-white/60 border border-border text-sm font-medium transition-all duration-200 hover:bg-white/90 hover:border-ink/30"
             >
@@ -285,9 +284,10 @@ export default function PortfolioPage(): ReactElement {
             &ldquo;
           </span>
           <p className="font-serif text-[clamp(1.25rem,2.5vw,2rem)] font-light leading-[1.45] tracking-[-0.02em] text-ink mb-8 reveal-far">
-            Building product systems from scratch — with a business degree, a founder&apos;s
-            P&amp;L instinct, and a researcher&apos;s understanding of users. I connect strategy,
-            design and technology into products that actually ship.
+            Product manager who takes B2B products from zero to scale. Co-founded Alqua, then
+            built and launched LINK Mobility&apos;s MyLINK portal from zero across 6 European
+            markets. Strong in discovery and UX, and building AI into both products and ways of
+            working.
           </p>
           <p className="text-xs font-semibold tracking-label uppercase text-ink-tertiary reveal-far [transition-delay:200ms]">
             Patricia Bayona Bultó &nbsp;·&nbsp; Product &amp; Design Leader
@@ -306,14 +306,18 @@ export default function PortfolioPage(): ReactElement {
               10+ years building from&nbsp;0&nbsp;to&nbsp;1
             </h2>
             <p className="text-sm leading-[1.75] text-ink-secondary mb-4 font-light">
-              I&apos;ve been VP of UX and Product Manager at LINK Mobility — one of Europe&apos;s
-              largest CPaaS platforms — and Co-Founder &amp; COO at Alqua, a MarTech SaaS I scaled
-              from 2 to 40+ employees and ~1.1M€ revenue.
+              At LINK Mobility, one of Europe&apos;s largest CPaaS platforms, I&apos;m Product
+              Manager — MyLINK Portal &amp; Engage (also VP of UX, Group, since 2022). Before that,
+              I was Co-Founder · Head of Product &amp; COO at Alqua, a MarTech SaaS I scaled from 2
+              to 40+ employees and ~1.1M€ revenue.
+            </p>
+            <p className="text-sm leading-[1.75] text-ink-secondary mb-4 font-light">
+              Education: Master in International Management — ESSEC Business School + Universidad
+              Pontificia Comillas (ranked #3 in class) · B.A. Business Administration — ICADE
+              (exchange at Copenhagen Business School).
             </p>
             <p className="text-sm leading-[1.75] text-ink-secondary mb-6 font-light">
-              I hold a Master in International Management from ESSEC (ranked #3 in class) and a
-              Business degree from ICADE. I&apos;m Spanish, English-proficient (Cambridge CPE), and
-              work fully remote.
+              Languages: Spanish (native) · English (Cambridge CPE) · French (DELF B1)
             </p>
 
             <div className="flex flex-wrap gap-4 mb-8">

@@ -1,5 +1,5 @@
 export const metadata = {
-  title: 'Recents — Patricia Bayona',
+  title: 'Recents',
   description: 'Your conversations with the AI Portfolio Assistant.',
 }
 

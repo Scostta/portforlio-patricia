@@ -11,9 +11,9 @@ import { ChatInterface } from './chat-interface.client'
 
 function formatRelativeTime(dateString: string): string {
   const diffDays = Math.floor((Date.now() - new Date(dateString).getTime()) / 86400000)
-  if (diffDays === 0) return 'hoy'
-  if (diffDays === 1) return 'hace 1 día'
-  return `hace ${diffDays} días`
+  if (diffDays === 0) return 'today'
+  if (diffDays === 1) return '1 day ago'
+  return `${diffDays} days ago`
 }
 
 // ─── Chats list view ─────────────────────────────────────────────────────────
@@ -79,7 +79,7 @@ function ChatsListView({
             <input
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              placeholder="Buscar en sus chats..."
+              placeholder="Search your chats..."
               className="w-full bg-[#2a2a2a] border border-white/[0.1] rounded-xl pl-10 pr-4 py-2.5 text-sm text-white/85 placeholder:text-white/30 focus:outline-none focus:border-accent transition-colors"
             />
           </div>
@@ -90,7 +90,7 @@ function ChatsListView({
               className="text-sm text-white/30 italic"
               style={{ animation: 'land-up 400ms 320ms both cubic-bezier(.4,0,.2,1)' }}
             >
-              {search ? 'No se encontraron conversaciones.' : 'Sin conversaciones aún.'}
+              {search ? 'No conversations found.' : 'No conversations yet.'}
             </p>
           ) : (
             <ul className="divide-y divide-white/[0.06]">
@@ -107,7 +107,7 @@ function ChatsListView({
                       {session.title}
                     </p>
                     <p className="text-xs text-white/30 mt-0.5">
-                      Último mensaje {formatRelativeTime(session.updated_at)}
+                      Last message {formatRelativeTime(session.updated_at)}
                     </p>
                   </button>
                 </li>

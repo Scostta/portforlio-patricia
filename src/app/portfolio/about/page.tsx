@@ -6,7 +6,7 @@ import { cn } from '~/utils/cn'
 
 export const metadata = {
   title: 'About',
-  description: 'Product Manager and UX Lead with 10+ years of experience. Formerly VP of UX at LINK Mobility and Co-Founder at Alqua.',
+  description: "Senior Product Manager · B2B Platforms · UX & AI. Built LINK Mobility's MyLINK portal (25,700+ users, 6 markets) and co-founded Alqua (2M€+ raised).",
 }
 
 function SectionLabel({ children }: { children: React.ReactNode }) {

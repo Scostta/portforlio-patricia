@@ -4,7 +4,7 @@ import { LOOKING_FOR, AVAIL_TAGS, CALL_PERKS } from '~/constants/contact'
 
 export const metadata = {
   title: 'Contact',
-  description: 'Get in touch with Patricia Bayona Bultó — Product Manager & UX Lead.',
+  description: 'Get in touch with Patricia Bayona Bultó — Senior Product Manager · B2B Platforms · UX & AI.',
 }
 
 function ArrowIcon() {
@@ -47,8 +47,8 @@ export default function ContactPage(): ReactElement {
                 </em>
               </h1>
               <p className="text-[1.05rem] text-ink-secondary leading-[1.65] max-w-[400px] animate-fade-up [animation-delay:160ms]">
-                I&rsquo;m open to Product Manager and UX Lead roles &mdash; remote or hybrid across
-                Europe. If you&rsquo;d like to talk, I&rsquo;d love to hear from you.
+                I&rsquo;m open to Senior and Lead Product Manager roles &mdash; fully remote in
+                Europe, or hybrid in Málaga, Seville or Cádiz. If you&rsquo;d like to talk, I&rsquo;d love to hear from you.
               </p>
             </div>
 

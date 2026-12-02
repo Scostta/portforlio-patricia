@@ -2,9 +2,9 @@ import type { ReactElement } from 'react'
 import Link from 'next/link'
 
 export const metadata = {
-  title: { absolute: 'Patricia Bayona — Product Manager & UX Lead' },
+  title: { absolute: 'Patricia Bayona — Senior Product Manager · B2B Platforms · UX & AI' },
   description:
-    'Portfolio of Patricia Bayona Bultó — Product Manager and UX Lead with 10+ years building digital products from 0 to 1. Formerly VP of UX at LINK Mobility and Co-Founder at Alqua.',
+    "Portfolio of Patricia Bayona Bultó — Senior Product Manager who takes B2B products from zero to scale. Built LINK Mobility's MyLINK portal (25,700+ users, 6 markets) and co-founded Alqua (2M€+ raised).",
 }
 
 export default function LandingPage(): ReactElement {
@@ -28,6 +28,11 @@ export default function LandingPage(): ReactElement {
                 />
               </svg>
             </div>
+
+            {/* Heading */}
+            <h1 className="text-[10px] font-semibold tracking-[0.18em] uppercase mb-3 text-white/35">
+              Patricia Bayona Bultó · Senior Product Manager · B2B Platforms · UX &amp; AI
+            </h1>
 
             {/* Label */}
             <p className="text-[10px] font-semibold tracking-[0.18em] uppercase mb-5 text-white/35">

@@ -24,85 +24,21 @@ type ChatInterfaceProps = {
   onOpenSidebar: () => void
 }
 
-// ─── Topics ──────────────────────────────────────────────────────────────────
+// ─── Suggested questions ─────────────────────────────────────────────────────
 
-const TOPICS = [
-  {
-    id: 'strategy',
-    label: 'Strategy',
-    icon: (
-      <svg width="13" height="13" viewBox="0 0 24 24" fill="none">
-        <circle cx="12" cy="12" r="3" stroke="currentColor" strokeWidth="1.5" />
-        <circle cx="12" cy="12" r="8" stroke="currentColor" strokeWidth="1.5" strokeDasharray="3 2" />
-        <path d="M12 2v2M12 20v2M2 12h2M20 12h2" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-      </svg>
-    ),
-    questions: [
-      'How do you approach product strategy when building from 0 to 1?',
-      'What frameworks do you use for roadmap prioritisation?',
-      'How did you align C-level stakeholders at LINK Mobility?',
-    ],
-  },
-  {
-    id: 'ux',
-    label: 'User Experience',
-    icon: (
-      <svg width="13" height="13" viewBox="0 0 24 24" fill="none">
-        <path d="M12 12c2.21 0 4-1.79 4-4S14.21 4 12 4 8 5.79 8 8s1.79 4 4 4z" stroke="currentColor" strokeWidth="1.5" />
-        <path d="M4 20c0-4 3.58-7 8-7s8 3 8 7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-      </svg>
-    ),
-    questions: [
-      'How do you run user research at scale across multiple countries?',
-      'How did you build and scale the UX team at LINK Mobility?',
-      'How do you balance design quality with fast delivery cycles?',
-    ],
-  },
-  {
-    id: 'experience',
-    label: 'Previous Experiences',
-    icon: (
-      <svg width="13" height="13" viewBox="0 0 24 24" fill="none">
-        <rect x="2" y="7" width="20" height="14" rx="2" stroke="currentColor" strokeWidth="1.5" />
-        <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" stroke="currentColor" strokeWidth="1.5" />
-      </svg>
-    ),
-    questions: [
-      'What was your biggest achievement at LINK Mobility?',
-      'What did you build at Alqua and what was the business outcome?',
-      'What did you learn from being a co-founder for 4 years?',
-    ],
-  },
-  {
-    id: 'skills',
-    label: 'Skills',
-    icon: (
-      <svg width="13" height="13" viewBox="0 0 24 24" fill="none">
-        <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" />
-      </svg>
-    ),
-    questions: [
-      'What tools and methods do you use day-to-day as a PM and UX Lead?',
-      'How do you use AI in your product and UX work?',
-      'What makes you different from other PMs or UX Leads?',
-    ],
-  },
-  {
-    id: 'cv',
-    label: 'Download CV',
-    icon: (
-      <svg width="13" height="13" viewBox="0 0 24 24" fill="none">
-        <path d="M12 3v13M7 11l5 5 5-5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M5 21h14" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-      </svg>
-    ),
-    questions: [
-      'What is your current availability for new roles?',
-      'What type of companies or roles are you targeting?',
-      'How can I get in touch with Patricia directly?',
-    ],
-  },
-]
+const SUGGESTED_QUESTIONS = [
+  'What has Patricia launched with AI?',
+  'What results did MyLINK achieve?',
+  'Has she worked with enterprise customers?',
+  'What kind of role is she looking for?',
+] as const
+
+const DOWNLOAD_ICON = (
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none">
+    <path d="M12 3v13M7 11l5 5 5-5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M5 21h14" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+  </svg>
+)
 
 // ─── Shared input box UI ─────────────────────────────────────────────────────
 
@@ -165,6 +101,7 @@ function ChatHome({
   onInputChange,
   onSend,
   onKeyDown,
+  onSuggestion,
   isTyping,
   leaving,
 }: {
@@ -172,11 +109,10 @@ function ChatHome({
   onInputChange: (e: React.ChangeEvent<HTMLTextAreaElement>) => void
   onSend: () => void
   onKeyDown: (e: KeyboardEvent<HTMLTextAreaElement>) => void
+  onSuggestion: (question: string) => void
   isTyping: boolean
   leaving: boolean
 }): ReactElement {
-  const [activeId, setActiveId] = useState<string | null>(null)
-  const activeTopic = TOPICS.find((t) => t.id === activeId) ?? null
   const centeredInputRef = useRef<HTMLTextAreaElement>(null)
 
   const handleInputChange = (e: React.ChangeEvent<HTMLTextAreaElement>) => {
@@ -197,8 +133,11 @@ function ChatHome({
         style={{ animation: 'land-up 500ms 80ms both cubic-bezier(.4,0,.2,1)' }}
       >
         <h1 className="font-serif text-2xl lg:text-3xl text-white/85 mb-2">
-          Welcome, to Patricia's Portfolio AI Experience
+          Welcome to Patricia&apos;s AI portfolio assistant
         </h1>
+        <p className="text-sm text-white/40 max-w-md">
+          Ask about my experience, results and how I work. If I don&apos;t know something, I&apos;ll say so.
+        </p>
       </div>
 
       {/* Centered input */}
@@ -217,60 +156,30 @@ function ChatHome({
         />
       </div>
 
-      {/* Topic chips */}
-      <div className="flex flex-wrap justify-center gap-2 mb-4">
-        {TOPICS.map((topic, i) => {
-          if (topic.id === 'cv') {
-            return (
-              <a
-                key={topic.id}
-                href="/downloads/cv_patricia_bayona_en.pdf"
-                download
-                style={{ animation: `land-up-sm 350ms ${380 + i * 60}ms both cubic-bezier(.4,0,.2,1)` }}
-                className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border transition-all duration-150 bg-white/[0.06] text-white/50 border-white/[0.1] hover:border-accent hover:text-white/85"
-              >
-                <span className="text-white/30">{topic.icon}</span>
-                {topic.label}
-              </a>
-            )
-          }
-          return (
-            <button
-              key={topic.id}
-              onClick={() => setActiveId(activeId === topic.id ? null : topic.id)}
-              style={{ animation: `land-up-sm 350ms ${380 + i * 60}ms both cubic-bezier(.4,0,.2,1)` }}
-              className={cn(
-                'flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border transition-all duration-150',
-                activeId === topic.id
-                  ? 'bg-accent text-white border-accent shadow-sm'
-                  : 'bg-white/[0.06] text-white/50 border-white/[0.1] hover:border-accent hover:text-white/85',
-              )}
-            >
-              <span className={activeId === topic.id ? 'text-white' : 'text-white/30'}>
-                {topic.icon}
-              </span>
-              {topic.label}
-            </button>
-          )
-        })}
+      {/* Suggested question chips — clicking one sends it as the user's message */}
+      <div className="flex flex-wrap justify-center gap-2 mb-4 max-w-xl">
+        {SUGGESTED_QUESTIONS.map((q, i) => (
+          <button
+            key={q}
+            onClick={() => onSuggestion(q)}
+            disabled={isTyping}
+            style={{ animation: `land-up-sm 350ms ${380 + i * 60}ms both cubic-bezier(.4,0,.2,1)` }}
+            className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border transition-all duration-150 bg-white/[0.06] text-white/50 border-white/[0.1] hover:border-accent hover:text-white/85"
+          >
+            <span className="text-accent">›</span>
+            {q}
+          </button>
+        ))}
+        <a
+          href="/downloads/CV_Patricia_Bayona_Senior_PM.pdf"
+          download
+          style={{ animation: `land-up-sm 350ms ${380 + SUGGESTED_QUESTIONS.length * 60}ms both cubic-bezier(.4,0,.2,1)` }}
+          className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border transition-all duration-150 bg-white/[0.06] text-white/50 border-white/[0.1] hover:border-accent hover:text-white/85"
+        >
+          <span className="text-white/30">{DOWNLOAD_ICON}</span>
+          Download CV
+        </a>
       </div>
-
-      {/* Questions for active topic */}
-      {activeTopic && (
-        <div className="w-full max-w-xl space-y-1 animate-fade-in">
-          {activeTopic.questions.map((q) => (
-            <button
-              key={q}
-              onClick={() => onSend()}
-              onMouseDown={() => onInputChange({ target: { value: q } } as React.ChangeEvent<HTMLTextAreaElement>)}
-              className="w-full text-left text-sm text-white/50 hover:text-white/85 bg-white/[0.05] hover:bg-white/[0.08] rounded-xl px-4 py-2.5 transition-colors duration-150 border border-white/[0.08] flex items-start gap-2.5"
-            >
-              <span className="text-accent shrink-0 mt-0.5">›</span>
-              {q}
-            </button>
-          ))}
-        </div>
-      )}
 
       {/* Get in touch CTA */}
       <div
@@ -645,6 +554,7 @@ export function ChatInterface({
               onInputChange={handleInputChange}
               onSend={() => sendMessage(input)}
               onKeyDown={handleKeyDown}
+              onSuggestion={(q) => sendMessage(q)}
               isTyping={isTyping}
               leaving={leaving}
             />

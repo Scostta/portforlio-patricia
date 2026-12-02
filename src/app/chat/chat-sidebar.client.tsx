@@ -150,7 +150,7 @@ function SessionItem({
             <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
               <path d="M9.5 1.5a1.414 1.414 0 0 1 2 2L4 11H1.5V8.5L9.5 1.5z" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
-            Renombrar
+            Rename
           </button>
           <div className="my-1 border-t border-white/[0.08]" />
           <button
@@ -160,7 +160,7 @@ function SessionItem({
             <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
               <path d="M1.5 3.5h10M4.5 3.5V2.5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v1M5.5 6v3.5M7.5 6v3.5M2.5 3.5l.5 7a1 1 0 0 0 1 1h5a1 1 0 0 0 1-1l.5-7" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
-            Eliminar
+            Delete
           </button>
         </div>
       )}
@@ -207,7 +207,7 @@ export function ChatSidebar({
             <>
               <button
                 onClick={() => setIsCollapsed(false)}
-                title="Expandir barra lateral"
+                title="Expand sidebar"
                 className="w-7 h-7 flex items-center justify-center rounded-md text-white/30 hover:text-white/70 hover:bg-white/[0.07] transition-colors"
               >
                 <CollapseIcon expanded={false} />
@@ -228,7 +228,7 @@ export function ChatSidebar({
               </Link>
               <button
                 onClick={() => setIsCollapsed(true)}
-                title="Colapsar barra lateral"
+                title="Collapse sidebar"
                 className="shrink-0 ml-2 w-7 h-7 flex items-center justify-center rounded-md text-white/30 hover:text-white/70 hover:bg-white/[0.07] transition-colors"
               >
                 <CollapseIcon expanded={true} />
@@ -297,7 +297,7 @@ export function ChatSidebar({
               </>
             )}
             {sessions.length === 0 && (
-              <p className="px-3 py-2 text-2xs text-white/25 italic">Sin conversaciones aún</p>
+              <p className="px-3 py-2 text-2xs text-white/25 italic">No conversations yet</p>
             )}
           </div>
         )}

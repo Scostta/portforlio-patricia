@@ -9,7 +9,7 @@ export function Footer() {
             Interested in working together?
           </h3>
           <p className="text-sm text-white/50">
-            Open to Product Manager and UX Lead roles — remote or hybrid in Europe.
+            Open to Senior and Lead Product Manager roles — fully remote in Europe, or hybrid in Málaga, Seville or Cádiz.
           </p>
         </div>
         <div className="flex flex-wrap gap-3">
@@ -23,7 +23,7 @@ export function Footer() {
             </svg>
           </Link>
           <a
-            href="/downloads/cv_patricia_bayona_en.pdf"
+            href="/downloads/CV_Patricia_Bayona_Senior_PM.pdf"
             download
             className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg border border-white/20 text-white/70 hover:border-white/40 hover:text-white tracking-wide transition-colors duration-200"
           >
