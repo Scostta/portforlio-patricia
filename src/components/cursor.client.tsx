@@ -25,6 +25,7 @@ export function Cursor(): ReactElement {
     const dot = dotRef.current
     if (!dot) return
     dot.style.opacity = '1'
+    document.documentElement.classList.add('has-custom-cursor')
 
     const onMove = (e: MouseEvent) => {
       posRef.current = { x: e.clientX, y: e.clientY }
@@ -81,6 +82,8 @@ export function Cursor(): ReactElement {
       document.removeEventListener('mouseout', onOut)
       document.removeEventListener('click', onClick)
       cancelAnimationFrame(rafRef.current)
+      document.documentElement.classList.remove('has-custom-cursor')
+      dot.style.opacity = '0'
     }
   }, [])
 

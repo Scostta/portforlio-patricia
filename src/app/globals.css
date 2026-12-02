@@ -20,20 +20,20 @@
 }
 
 @layer base {
-  @media (pointer: fine) {
+  /* Hide the native cursor only while the custom cursor (cursor.client.tsx) is active.
+     The class is added by the component, so if it bails out (touch, reduced motion)
+     the native cursor stays visible. */
+  html.has-custom-cursor body,
+  html.has-custom-cursor a,
+  html.has-custom-cursor button {
+    cursor: none;
+  }
 
-    body,
-    a,
-    button {
-      cursor: none;
-    }
-
-    .lightbox-root,
-    .lightbox-root a,
-    .lightbox-root button,
-    .lightbox-root img {
-      cursor: default;
-    }
+  html.has-custom-cursor .lightbox-root,
+  html.has-custom-cursor .lightbox-root a,
+  html.has-custom-cursor .lightbox-root button,
+  html.has-custom-cursor .lightbox-root img {
+    cursor: default;
   }
 }
 
