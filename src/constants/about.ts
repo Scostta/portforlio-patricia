@@ -1,89 +1,65 @@
 export const EXPERIENCE = [
   {
     company: 'LINK Mobility',
-    context: 'Oslo-listed CPaaS · ~700 employees · 18 countries · NOK 7bn revenue · 50,000+ customers · 20bn+ messages/year',
-    role: 'VP of UX & Product Manager',
+    context: 'Oslo-listed CPaaS · ~700 employees · 18 countries · 50,000+ customers · 20bn+ messages sent/year. Also VP of UX (Group) since 2022, promoted one year after joining while keeping full PM ownership.',
+    role: 'Product Manager — MyLINK Portal & Engage',
     period: '2021 – Present',
-    note: 'Promoted to VP of UX in 2022 · one year after joining · whilst retaining full PM responsibilities',
+    note: undefined,
     highlights: [
       {
-        subrole: 'Group Product Manager — MyLINK Portal',
+        subrole: '',
         items: [
-          "Defined the long-term product vision through a founding Blueprint that unified strategy across 50+ legacy products — still the organisation's north star reference today.",
-          'Launched MyLINK Portal in 6 European markets, growing to 25,700+ users and 1,800+ monthly users (13x in two years) while bounce rate fell from 22% to under 10%.',
-          'Designed a soft migration strategy that sunset 10+ legacy products with 91–100% completion rates in Nordic markets.',
-          'Defined go-to-market playbooks for each market, training sales, support and product teams across countries and time zones.',
-          'Managed full roadmap prioritisation, sprint planning and stakeholder communication up to C-1 level.',
-        ],
-      },
-      {
-        subrole: 'VP of UX — Group',
-        items: [
-          'Built and scaled the UX team (up to 5 people across Macedonia, Germany and Norway); managed hiring, performance reviews and offsites.',
-          'Designed and maintained the company-wide design system in Figma, adopted across multiple product teams.',
-          'Created the UX Operating Model — defining how research, design, validation and delivery work together across PM, Tech and UX.',
-          'Led UX research across SMS, WhatsApp, RCS, Email, Viber and Multichannel products; coached PMs on research methods.',
-          'Founded and led an internal AI Learning Hub with structured curriculum across three tracks.',
-          'Led the beta launch of an AI-assisted message composer feature in collaboration with an external AI partner.',
+          'Created MyLINK Portal from zero — vision, team and product — and launched it in 6 European markets, growing to 25,700+ users and 1,800+ monthly users (13x in two years) while bounce rate fell from 22% to under 10%.',
+          'Built the product with a brand-new team of 15+ that had never built customer-facing UI products; still leading it 5 years on.',
+          'Designed a soft migration strategy that sunset 10+ legacy products with 91–100% customer migration in Nordic markets.',
+          "Designed self-service tools used by half of all users; in 2026, support cases for the portal's SMS API fell ~65% while usage grew 2.5x, and go-live support requests dropped ~85%.",
+          'Led the global go-to-market of MyLINK Engage (2024–2025).',
+          'VP of UX: led a UX team of 5 across Germany, Macedonia and Norway with only one departure in 5 years; created the UX Operating Model and the company-wide design system; founded an internal AI Learning Hub.',
+          'Led an AI-first rebuild of the design system (delivered in half the expected time) and the beta launch of an AI message composer with an external AI partner.',
         ],
       },
     ],
   },
   {
     company: 'Alqua',
-    context: 'MarTech & Big Data firm · Alqua Cloud (proprietary Social Media & intelligence SaaS) + Alqua Digital (consulting) · clients incl. Mercedes-Benz, Santander, Danone, Unilever, AVIS, BBC',
-    role: 'Co-Founder & COO',
+    context: 'MarTech & Big Data · Alqua Cloud (social media intelligence SaaS) + Alqua Digital (consulting) · clients incl. Mercedes-Benz, Santander, Danone, Unilever, AVIS, BBC',
+    role: 'Co-Founder · Head of Product & COO',
     period: '2017 – 2021',
     note: undefined,
     highlights: [
       {
         subrole: '',
         items: [
-          'Defined and executed the product strategy for Alqua Cloud from MVP through multiple iterations over 4 years.',
-          'Scaled the platform database from 5,000 to 7 million property listings, managing the full product, operations and commercial cycle.',
-          'Conducted 300+ user interviews across 4 years; translated qualitative insights into iterations that drove 80% customer retention.',
-          'Grew the company from 2 to 40+ direct employees across product, engineering, sales and customer success.',
-          'Managed full P&L, cashflow and financial reporting across two business divisions.',
-          'Raised 2M€+ in capital across multiple rounds including ENISA, ICO and private investors.',
-          'Executed a full strategic pivot during COVID-19 — transitioning the tech team to consulting and redesigning the product for new market conditions.',
+          'Took Alqua Cloud from MVP to a scaled SaaS, launching 10+ products and growing from 5,000 to 7 million social media accounts tracked.',
+          'Ran 300+ customer interviews that drove 80% customer retention.',
+          'Raised 2M€+ (ENISA, ICO, private investors) and owned all financial decisions, reporting directly to the board.',
+          'Grew the team from 2 to 40+ and led the company through 6 strategic pivots.',
         ],
       },
     ],
-  },
-  {
-    company: 'Sybilla',
-    context: 'National Award of Fashion 2015 · Retail industry',
-    role: 'Intern — Strategy & Product Launching',
-    period: 'May – Sep 2015',
-    note: undefined,
-    highlights: [],
   },
 ]
 
 export const ABOUT_SKILLS = [
   {
     area: 'Product',
-    items: 'Roadmapping · Prioritisation · Sprint Planning · OKRs · QBRs · Go-to-Market · Stakeholder Management',
+    items: 'Discovery · Roadmapping · Prioritisation · OKRs · Go-to-Market · Pricing · P&L',
   },
   {
     area: 'UX & Research',
-    items: 'User Interviews · Double Diamond · Figma · Prototyping · Usability Testing · Data Analytics',
+    items: 'User interviews · Usability testing · Prototyping · Design systems · Figma',
   },
   {
-    area: 'Tools',
-    items: 'Jira · Confluence · Hotjar · Plausible · Google Analytics · Notion · Miro',
+    area: 'AI',
+    items: 'AI prototyping · Research synthesis · Requirements · Claude · Claude Code · Figma · Dovetail',
   },
   {
-    area: 'Tech Literacy',
-    items: 'HTML · CSS · MySQL · PHP (functional) · API concepts · CPaaS architecture',
+    area: 'Data & Tech',
+    items: 'A/B testing · Cohort analysis · Google Analytics · Hotjar · Plausible · MySQL (functional) · APIs · CPaaS',
   },
   {
-    area: 'AI Tools',
-    items: 'ChatGPT · Claude · Notion AI · AI-assisted research synthesis · AI for requirements, communication & team development',
-  },
-  {
-    area: 'Business',
-    items: 'P&L Management · Fundraising · Agile / Scrum / Kanban · Cross-cultural Team Leadership',
+    area: 'Delivery',
+    items: 'Jira · Confluence · Notion · Miro · Scrum · Kanban',
   },
 ]
 
@@ -100,12 +76,6 @@ export const EDUCATION = [
     period: '2012 – 2016',
     note: 'Financial specialisation · Exchange semester at Copenhagen Business School (CBS), 2014',
   },
-  {
-    degree: 'Bilingual Education',
-    school: 'Kensington School',
-    period: '1999 – 2012',
-    note: '',
-  },
 ]
 
 export const ABOUT_STATS = [
@@ -118,14 +88,14 @@ export const ABOUT_STATS = [
 export const LANGUAGES = [
   { name: 'English', level: 'C2 · Cambridge CPE' },
   { name: 'Spanish', level: 'Native' },
-  { name: 'French',  level: 'Professional' },
+  { name: 'French',  level: 'Intermediate (DELF B1)' },
 ] as const
 
 export const PERSONAL_FACTS = [
-  { label: 'Location',      value: 'Madrid, Spain',              detail: 'Open to full remote across Europe' },
+  { label: 'Location',      value: 'Tarifa, Spain',              detail: 'Open to full remote across Europe' },
   { label: 'Availability',  value: 'Open to hire',               detail: 'Senior PM · Lead PM' },
   { label: 'Academic',      value: 'MIM — ranked #3 in class',   detail: 'ESSEC Business School + Universidad Pontificia Comillas' },
   { label: 'International', value: 'Paris · Copenhagen · Oslo',  detail: 'Studied, exchanged and worked across Europe' },
   { label: 'Certification', value: 'Cambridge CPE',              detail: 'C2 English proficiency · Cambridge University Press' },
-  { label: 'Career path',   value: 'Finance → Startup → VP',     detail: 'Business degree to Co-Founder to VP at enterprise' },
+  { label: 'Career path',   value: 'Business → Founder → Product', detail: 'Business degree to co-founder to product manager at an Oslo-listed CPaaS' },
 ] as const

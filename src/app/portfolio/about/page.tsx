@@ -39,12 +39,12 @@ export default function AboutPage(): ReactElement {
 
               {/* Role */}
               <p className="text-sm font-light italic tracking-[0.04em] text-accent mb-7 animate-fade-up [animation-delay:200ms]">
-                VP of UX &amp; Product Manager &nbsp;·&nbsp; Head of UX
+                Senior Product Manager &nbsp;·&nbsp; B2B Platforms &nbsp;·&nbsp; UX &amp; AI
               </p>
 
               {/* Bio */}
               <p className="text-sm leading-relaxed font-light text-ink-secondary max-w-[560px] mb-7 animate-fade-up [animation-delay:280ms]">
-                I&apos;m a Product &amp; Design Leader with 10+ years at the intersection of strategy, UX and business. Formerly Co-Founder &amp; COO of Alqua — a MarTech startup I helped grow from two people to 40 — and VP of UX at LINK Mobility, one of Europe&apos;s largest CPaaS platforms. I came to product through business, not design school, which means I think about every decision in terms of what it costs, generates, and makes possible.
+                I&apos;m a product manager with 10+ years taking B2B products from zero to scale. At LINK Mobility, one of Europe&apos;s largest CPaaS platforms, I built and launched the MyLINK portal from zero across 6 European markets, and I&apos;ve also been VP of UX for the group since 2022. Before that, I co-founded Alqua, a MarTech SaaS I helped grow from 2 to 40+ people. I came to product through business, not design school, which means I think about every decision in terms of what it costs, generates and makes possible.
               </p>
 
               {/* Contact pills */}
@@ -300,9 +300,8 @@ export default function AboutPage(): ReactElement {
             </p>
             <p className="text-sm leading-[1.8] font-light text-ink-secondary">
               I&apos;m a kitesurfer based in Tarifa, in the south of Spain — one of the windiest places in
-              Europe, which suits me fine. I also paint, abstract work that I sell through my own small
-              online business. And occasionally I advise early-stage startups through{' '}
-              Borkenleg.
+              Europe, which suits me fine. I&apos;ve also painted and sold abstract work through a small
+              online business, and advised early-stage startups through Borkenleg.
             </p>
           </div>
           <div className="reveal [transition-delay:150ms]">

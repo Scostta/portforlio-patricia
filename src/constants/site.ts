@@ -14,6 +14,6 @@ export const HOME_STATS = [
 export const SKILLS_BENTO = [
   { area: 'Core',       title: 'Product Strategy',      tags: ['Roadmapping', 'Prioritisation', 'OKRs', 'Discovery', '0→1'] },
   { area: 'Design',     title: 'UX & Research',         tags: ['Figma', 'User Research', 'Prototyping', 'Design Systems'] },
-  { area: 'Leadership', title: 'Business & Commercial', tags: ['P&L', 'GTM', 'Stakeholders', 'ESSEC MBA'] },
+  { area: 'Leadership', title: 'Business & Commercial', tags: ['P&L', 'GTM', 'Stakeholders', 'ESSEC MIM'] },
   { area: 'Methods',    title: 'Process & Tools',       tags: ['Agile', 'Jira', 'Notion', 'AI prototyping', 'AI research synthesis', 'Claude', 'Claude Code', 'Dovetail', 'A/B testing', 'Cohort analysis'] },
 ] as const

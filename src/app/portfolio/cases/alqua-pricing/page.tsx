@@ -208,7 +208,7 @@ export default function AlquaPricingPage(): ReactElement {
             {[
               ['Client', 'Alqua'],
               ['Sector', 'MarTech · SaaS'],
-              ['Role', 'Co-Founder & COO / Product Lead'],
+              ['Role', 'Co-Founder · Head of Product & COO'],
               ['Markets', 'Spain · Latin America'],
               ['Timeline', '2018 – 2021'],
             ].map(([k, v], i) => (

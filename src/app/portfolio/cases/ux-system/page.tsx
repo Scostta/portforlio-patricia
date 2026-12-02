@@ -51,7 +51,7 @@ const ROLE_CARDS = [
   {
     icon: 'M17 8a5 5 0 11-10 0 5 5 0 0110 0zM3 21v-1a6 6 0 016-6h6a6 6 0 016 6v1',
     title: 'Team development',
-    body: 'Fortnightly retrospectives, shared Figma templates, and Confluence documentation that built a common working culture across Spain, Macedonia and Bulgaria.',
+    body: 'Fortnightly retrospectives, shared Figma templates, and Confluence documentation that built a common working culture across Germany, Macedonia and Norway.',
   },
   {
     icon: 'M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z',
@@ -314,7 +314,7 @@ export default function UxSystemPage(): ReactElement {
             {[
               ['Client', 'LINK Mobility'],
               ['Sector', 'CPaaS · Enterprise messaging'],
-              ['Role', 'VP of UX & Product Manager'],
+              ['Role', 'Product Manager & VP of UX'],
               ['Scope', 'Process · Tools · Team · Culture'],
               ['Timeline', '2021 — Present'],
             ].map(([k, v], i) => (

@@ -223,7 +223,7 @@ export default function AlquaDigitalIndexPage(): ReactElement {
             {[
               ['Client', 'Alqua'],
               ['Sector', 'MarTech · SaaS'],
-              ['Role', 'Co-Founder & Product Lead'],
+              ['Role', 'Co-Founder · Head of Product & COO'],
               ['Markets', 'Spain · Latin America'],
               ['Timeline', '2019 – 2021'],
             ].map(([k, v], i) => (

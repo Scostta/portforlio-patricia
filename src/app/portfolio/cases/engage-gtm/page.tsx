@@ -130,7 +130,7 @@ export default function EngageGtmPage(): ReactElement {
                 CASE STUDY
               </span>
               <span className="w-6 h-px bg-ink/20" aria-hidden />
-              <span className="text-fine text-ink-secondary">LINK Mobility · 2024 — Present</span>
+              <span className="text-fine text-ink-secondary">LINK Mobility · 2024 — 2025</span>
             </div>
 
             {/* Title */}
@@ -212,7 +212,7 @@ export default function EngageGtmPage(): ReactElement {
               ['Product', 'MyLINK Engage'],
               ['Role', 'Group PM — GTM Lead'],
               ['Markets', 'Norway · Sweden · Denmark'],
-              ['Timeline', '2024 – Present'],
+              ['Timeline', '2024 – 2025'],
             ].map(([k, v], i) => (
               <div key={k} className="animate-fade-up" style={{ animationDelay: `${720 + i * 80}ms` }}>
                 <div className="text-2xs font-semibold tracking-label uppercase text-ink-tertiary mb-1">{k}</div>

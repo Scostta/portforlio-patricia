@@ -186,7 +186,7 @@ export default function ContactPage(): ReactElement {
                 Prefer to talk?
               </h2>
               <p className="text-sm text-ink-tertiary leading-[1.55]">
-                If you prefer a conversation, book a 45-minute call — just bring your questions.
+                If you prefer a conversation, book a 30-minute call — just bring your questions.
               </p>
             </div>
 

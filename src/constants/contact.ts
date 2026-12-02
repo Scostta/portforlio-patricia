@@ -6,4 +6,4 @@ export const LOOKING_FOR = [
 
 export const AVAIL_TAGS = ['Senior Product Manager', 'Lead Product Manager', 'Remote Europe', 'Hybrid · Málaga, Seville, Cádiz'] as const
 
-export const CALL_PERKS = ['45-min intro call', 'No agenda required', 'Via Google Meet'] as const
+export const CALL_PERKS = ['30-min intro call', 'No agenda required', 'Via Google Meet'] as const

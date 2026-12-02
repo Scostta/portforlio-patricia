@@ -47,7 +47,7 @@ export const CASES_META: CaseMeta[] = [
     subtitle: 'Unifying 50+ legacy products into one platform — from the inside out',
     tags: ['Product Strategy', 'UX Leadership', 'Organisational Change', 'Go-to-Market', 'Platform Design'],
     company: 'LINK Mobility',
-    role: 'VP of UX & Product Manager',
+    role: 'Product Manager (also VP of UX since 2022)',
     timeline: '2021 – Present',
   },
   {
@@ -57,7 +57,7 @@ export const CASES_META: CaseMeta[] = [
     subtitle: 'Designing the process, methodology and feedback loops that made research-led product development real at LINK',
     tags: ['UX Process Design', 'Research Methodology', 'Team Building', 'Customer Program', 'AI Integration'],
     company: 'LINK Mobility',
-    role: 'VP of UX & Product Manager',
+    role: 'Product Manager & VP of UX',
     timeline: '2021 – Present',
   },
   {
@@ -67,7 +67,7 @@ export const CASES_META: CaseMeta[] = [
     subtitle: 'From a technical Jira timeline nobody could read to a system that serves engineers, product teams and stakeholders — simultaneously',
     tags: ['Roadmap Strategy', 'Stakeholder Management', 'Cross-team Coordination', 'Tooling', 'Process Design'],
     company: 'LINK Mobility',
-    role: 'VP of UX & Product Manager',
+    role: 'Product Manager & VP of UX',
     timeline: '2021 – Present',
   },
   {
@@ -78,7 +78,7 @@ export const CASES_META: CaseMeta[] = [
     tags: ['Go-to-Market', 'Cross-market Coordination', 'Product Internationalisation', 'Stakeholder Management', 'Operational Readiness'],
     company: 'LINK Mobility',
     role: 'Group PM — Global GTM Lead',
-    timeline: '2024 – Present',
+    timeline: '2024 – 2025',
   },
   {
     slug: 'alqua-pricing',
@@ -87,7 +87,7 @@ export const CASES_META: CaseMeta[] = [
     subtitle: 'How changing how we charged — not what we built — unlocked a new growth curve at Alqua',
     tags: ['Business Model Innovation', 'Pricing Strategy', 'Revenue Growth', 'Market Entry', 'Upselling'],
     company: 'Alqua',
-    role: 'Co-Founder & COO / Product Lead',
+    role: 'Co-Founder · Head of Product & COO',
     timeline: '2018 – 2021',
   },
   {
@@ -97,7 +97,7 @@ export const CASES_META: CaseMeta[] = [
     subtitle: 'Turning internal data into a public ranking — and a public ranking into a lead generation engine',
     tags: ['Product-Led Growth', 'Lead Generation', 'Data Product', 'Algorithm Design', 'Conversion Architecture'],
     company: 'Alqua',
-    role: 'Co-Founder & Product Lead',
+    role: 'Co-Founder · Head of Product & COO',
     timeline: '2019 – 2021',
   },
 ]

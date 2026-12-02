@@ -115,7 +115,7 @@ export default function PortfolioPage(): ReactElement {
           <div className="flex items-center gap-3 mb-8 animate-fade-up [animation-delay:100ms]">
             <div className="w-8 h-px bg-gradient-to-r from-accent to-transparent" aria-hidden />
             <span className="text-2xs font-semibold tracking-widest uppercase text-ink-tertiary">
-              Product &amp; Design Leader · Available for hire
+              Senior Product Manager · Open to new roles
             </span>
           </div>
 
@@ -139,10 +139,10 @@ export default function PortfolioPage(): ReactElement {
 
           {/* Description */}
           <p className="text-body leading-[1.6] text-ink-secondary mb-8 max-w-[52ch] animate-fade-up [animation-delay:440ms]">
-            I connect strategy, design and technology into products that ship — with a business degree,
-            a founder&apos;s P&amp;L instinct, and a researcher&apos;s understanding of users.
-            Formerly <strong className="text-ink font-medium">VP of UX at LINK Mobility</strong> and
-            Co-Founder at <strong className="text-ink font-medium">Alqua</strong>.
+            Product manager with 10+ years building B2B platforms. Currently Product Manager at{' '}
+            <strong className="text-ink font-medium">LINK Mobility</strong> (MyLINK Portal &amp; Engage,
+            also VP of UX since 2022); previously Co-Founder · Head of Product &amp; COO at{' '}
+            <strong className="text-ink font-medium">Alqua</strong>.
           </p>
 
           {/* Tags */}
@@ -290,7 +290,7 @@ export default function PortfolioPage(): ReactElement {
             working.
           </p>
           <p className="text-xs font-semibold tracking-label uppercase text-ink-tertiary reveal-far [transition-delay:200ms]">
-            Patricia Bayona Bultó &nbsp;·&nbsp; Product &amp; Design Leader
+            Patricia Bayona Bultó &nbsp;·&nbsp; Senior Product Manager
           </p>
         </div>
       </section>

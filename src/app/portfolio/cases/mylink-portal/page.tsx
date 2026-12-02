@@ -104,7 +104,7 @@ const SITUATION_PANELS: SituationPanel[] = [
 const ROLE_CARDS = [
   { icon: 'M5 3h14v18l-7-3-7 3V3z', title: 'Product strategy', body: 'Vision and roadmap for the portal across 6 European markets.' },
   { icon: 'M12 2a10 10 0 100 20A10 10 0 0012 2zM2 12h20M12 2a15 15 0 010 20M12 2a15 15 0 000 20', title: 'Go-to-market', body: 'Execution and rollout across NO, DK, FI, SE, ES, and Global Sales.' },
-  { icon: 'M16 11a4 4 0 10-8 0 4 4 0 008 0zM3 21v-2a4 4 0 014-4h10a4 4 0 014 4v2', title: 'UX team leadership', body: 'Leading the UX team across Spain, Macedonia, and Bulgaria.' },
+  { icon: 'M16 11a4 4 0 10-8 0 4 4 0 008 0zM3 21v-2a4 4 0 014-4h10a4 4 0 014 4v2', title: 'UX team leadership', body: 'Leading the UX team across Germany, Macedonia and Norway.'},
   { icon: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', title: 'Design system', body: 'End-to-end ownership of the portal\'s component library and design standards.' },
   { icon: 'M17 8a5 5 0 11-10 0 5 5 0 0110 0zM3 21v-1a6 6 0 016-6h6a6 6 0 016 6v1', title: 'Stakeholder management', body: 'From local market teams to C-1 leadership across the group.' },
   { icon: 'M21 12a9 9 0 11-18 0 9 9 0 0118 0zM12 7v5l3 2', title: 'Organisational change', body: 'Making it happen in an environment where it had been tried — and failed — before.' },
@@ -112,10 +112,11 @@ const ROLE_CARDS = [
 
 const RESULTS = [
   { value: '25,700+', label: 'Portal users', context: 'Across 6 European markets', hero: true },
-  { value: '8m 41s', label: 'Avg. session duration', context: '14% bounce rate — strong for B2B enterprise', hero: false },
+  { value: '13x', label: 'Monthly users in two years', context: 'Bounce rate down from 22% to under 10%', hero: false },
+  { value: '~65%', label: 'Fewer support cases', context: 'SMS API, 2026, while portal usage grew 2.5x', hero: false },
   { value: '10+', label: 'Legacy products', context: 'Migrated or sunset — 91–100% completion in Nordics', hero: false },
   { value: '6', label: 'Markets launched', context: 'Norway, Denmark, Finland, Sweden, Spain, Global Sales', hero: false },
-  { value: '1', label: 'Team departure', context: 'In 4 years — the Macedonia team has since grown', hero: false },
+  { value: '1', label: 'Team departure', context: 'In 5 years — the Macedonia team has since grown', hero: false },
   { value: '0', label: 'Open billing exceptions', context: 'Provisioning unification ended the daily financial fires', hero: false },
 ]
 
@@ -391,6 +392,9 @@ export default function MylinkPortalPage(): ReactElement {
                 <PortalMock />
               </BrowserFrame>
             </div>
+            <p className="mt-4 text-center text-2xs text-ink-tertiary">
+              Illustrative mock-up — not real customer data
+            </p>
           </div>
         </div>
 
@@ -400,9 +404,9 @@ export default function MylinkPortalPage(): ReactElement {
             {[
               ['Client', 'LINK Mobility'],
               ['Sector', 'CPaaS · Enterprise messaging'],
-              ['Role', 'PM → VP of UX'],
+              ['Role', 'Product Manager (also VP of UX since 2022)'],
               ['Markets', '6 (NO · DK · FI · SE · ES · Global)'],
-              ['Team', '3 countries · 1 departure in 4y'],
+              ['Team', '3 countries · 1 departure in 5 years'],
             ].map(([k, v], i) => (
               <div key={k} className="animate-fade-up" style={{ animationDelay: `${720 + i * 80}ms` }}>
                 <div className="text-2xs font-semibold tracking-label uppercase text-ink-tertiary mb-1">{k}</div>
@@ -444,8 +448,8 @@ export default function MylinkPortalPage(): ReactElement {
           <div className="max-w-[800px] mx-auto mb-16 text-center reveal">
             <div className="text-xs font-semibold tracking-label uppercase text-accent mb-4">02 — My role &amp; scope</div>
             <h2 className="font-serif font-medium leading-[1.1] tracking-[-0.02em] text-ink text-fluid-md">
-              Hired as PM. Promoted to VP of UX within a year.{' '}
-              <span className="text-ink-secondary font-normal">Building product, team, and process simultaneously.</span>
+              Hired as Product Manager. Also VP of UX within a year.{' '}
+              <span className="text-ink-secondary font-normal">Building product, team and process simultaneously.</span>
             </h2>
           </div>
           <div className="grid gap-4 max-w-[1100px] mx-auto grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
@@ -485,7 +489,7 @@ export default function MylinkPortalPage(): ReactElement {
                 <div className="text-2xs font-semibold tracking-label uppercase text-accent mb-5">A turning point</div>
                 <div className="space-y-4 text-base leading-[1.65] text-ink-secondary">
                   <p>
-                    My first major test came early: a strategy workshop in Copenhagen with the company&apos;s senior managers. I was 30, the only PM in the room, surrounded by men in their 40s who had been debating these problems for years. The conversation was going in circles — arguments about what constituted a product versus a feature, about ownership and priorities.
+                    My first major test came early: a strategy workshop in Copenhagen with the company&apos;s senior managers. I was the only PM in the room, among senior managers who had been debating these problems for years. The conversation was going in circles — arguments about what constituted a product versus a feature, about ownership and priorities.
                   </p>
                   <p>At some point, my manager and the Head of Commercial were stuck. A long silence. I asked one question:</p>
                 </div>
@@ -577,7 +581,7 @@ export default function MylinkPortalPage(): ReactElement {
                     I then built a complete UX process from scratch: documented in Confluence, with Figma templates for every project type, with clear definitions of what research meant, how prototypes connected to engineering specs, how feedback loops worked. I invited the more resistant team members to contribute to the process rather than receive it. People defend what they help build.
                   </p>
                   <p>
-                    I also requested that HR run a team dynamics workshop — a structured process to surface how we worked together. Some people left after that. The team that remained has been stable ever since. No one has left. That&apos;s a metric too.
+                    I also requested that HR run a team dynamics workshop — a structured process to surface how we worked together. Some people left after that. Since then, the team has been remarkably stable — only one departure in five years. That&apos;s a metric too.
                   </p>
                 </div>
               </div>

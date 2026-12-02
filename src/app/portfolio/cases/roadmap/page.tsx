@@ -226,7 +226,7 @@ export default function RoadmapPage(): ReactElement {
             {[
               ['Client', 'LINK Mobility'],
               ['Product', 'MyLINK Portal'],
-              ['Role', 'VP of UX & Product Manager'],
+              ['Role', 'Product Manager & VP of UX'],
               ['Teams', 'Product · Tech · UX'],
               ['Timeline', '2021 – Present'],
             ].map(([k, v], i) => (
