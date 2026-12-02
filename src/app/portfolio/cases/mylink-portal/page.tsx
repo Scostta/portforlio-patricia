@@ -111,7 +111,7 @@ const ROLE_CARDS = [
 ]
 
 const RESULTS = [
-  { value: '12,900+', label: 'Unique users', context: 'Across 6 European markets', hero: true },
+  { value: '25,700+', label: 'Portal users', context: 'Across 6 European markets', hero: true },
   { value: '8m 41s', label: 'Avg. session duration', context: '14% bounce rate — strong for B2B enterprise', hero: false },
   { value: '10+', label: 'Legacy products', context: 'Migrated or sunset — 91–100% completion in Nordics', hero: false },
   { value: '6', label: 'Markets launched', context: 'Norway, Denmark, Finland, Sweden, Spain, Global Sales', hero: false },

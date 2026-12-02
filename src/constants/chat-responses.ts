@@ -34,7 +34,7 @@ Would you like to dig into any specific aspect of her experience?`,
     response: `Patricia's portfolio includes 6 case studies across two companies:
 
 **LINK Mobility (2021 – Present)**
-01 → **MyLINK Portal** — Unified 50+ legacy products into one platform. 12,900+ users across 6 European markets, 8m 41s average session duration.
+01 → **MyLINK Portal** — Unified 50+ legacy products into one platform. 25,700+ users across 6 European markets, 8m 41s average session duration.
 02 → **UX System** — Built the full research methodology (Double Diamond) from scratch. Created the Customer Program with enterprise clients like DNB.
 03 → **Building the Roadmap** — Transformed a Jira-only timeline into a stakeholder-readable system serving engineers, PMs, and leadership with one source of truth.
 04 → **MyLINK Engage GTM** — Led global go-to-market across Norway, Sweden, and Denmark for a product she didn't own, coordinating 8 workstreams through influence alone.
@@ -52,7 +52,7 @@ Which case would you like to explore in depth?`,
 Her main contribution was turning a fragmented product landscape (50+ legacy products from acquisitions) into a coherent, unified platform.
 
 **MyLINK Portal results:**
-• 12,900+ unique users across 6 European markets
+• 25,700+ users across 6 European markets
 • 8m 41s average session duration, 14% bounce rate (strong for B2B enterprise)
 • 10+ legacy products migrated or sunset
 • 0 open billing exceptions after provisioning unification

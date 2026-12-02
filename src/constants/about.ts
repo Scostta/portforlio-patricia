@@ -10,7 +10,7 @@ export const EXPERIENCE = [
         subrole: 'Group Product Manager — MyLINK Portal',
         items: [
           "Defined the long-term product vision through a founding Blueprint that unified strategy across 50+ legacy products — still the organisation's north star reference today.",
-          'Launched MyLINK Portal in 6 European markets reaching 12,900+ unique users, 8min 41s average session and 14% bounce rate.',
+          'Launched MyLINK Portal in 6 European markets, growing to 25,700+ users and 1,800+ monthly users (13x in two years) while bounce rate fell from 22% to under 10%.',
           'Designed a soft migration strategy that sunset 10+ legacy products with 91–100% completion rates in Nordic markets.',
           'Defined go-to-market playbooks for each market, training sales, support and product teams across countries and time zones.',
           'Managed full roadmap prioritisation, sprint planning and stakeholder communication up to C-1 level.',
