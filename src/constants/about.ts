@@ -109,10 +109,10 @@ export const EDUCATION = [
 ]
 
 export const ABOUT_STATS = [
-  { target: 12900, suffix: '+',   useLocale: true,  label: 'Portal users',      sub: 'across 6 European markets'      },
-  { target: 300,   suffix: '+',   useLocale: false, label: 'User interviews',    sub: 'conducted across both roles'     },
-  { target: 80,    suffix: '%',   useLocale: false, label: 'Customer retention', sub: 'at Alqua over 4 years'          },
-  { target: 2,     suffix: 'M€+', useLocale: false, label: 'Capital raised',     sub: 'ENISA, ICO & private investors' },
+  { target: 25700, suffix: '+',     useLocale: true,  label: 'Portal users',              sub: 'across 6 European markets (MyLINK)'    },
+  { target: 91,    suffix: '–100%', useLocale: false, label: 'Legacy customers migrated', sub: 'in Nordic markets'                     },
+  { target: 80,    suffix: '%',     useLocale: false, label: 'Customer retention',        sub: 'at Alqua'                              },
+  { target: 2,     suffix: 'M€+',   useLocale: false, label: 'Raised',                    sub: 'from ENISA, ICO and private investors' },
 ] as const
 
 export const LANGUAGES = [
@@ -123,8 +123,8 @@ export const LANGUAGES = [
 
 export const PERSONAL_FACTS = [
   { label: 'Location',      value: 'Madrid, Spain',              detail: 'Open to full remote across Europe' },
-  { label: 'Availability',  value: 'Open to hire',               detail: 'PM · Product Lead · UX Lead' },
-  { label: 'Academic',      value: 'ESSEC MIM — ranked #3',      detail: 'International Management, Paris · Pursued in English' },
+  { label: 'Availability',  value: 'Open to hire',               detail: 'Senior PM · Lead PM' },
+  { label: 'Academic',      value: 'MIM — ranked #3 in class',   detail: 'ESSEC Business School + Universidad Pontificia Comillas' },
   { label: 'International', value: 'Paris · Copenhagen · Oslo',  detail: 'Studied, exchanged and worked across Europe' },
   { label: 'Certification', value: 'Cambridge CPE',              detail: 'C2 English proficiency · Cambridge University Press' },
   { label: 'Career path',   value: 'Finance → Startup → VP',     detail: 'Business degree to Co-Founder to VP at enterprise' },

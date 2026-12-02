@@ -1,5 +1,5 @@
 export const metadata = {
-  title: 'Chat — Patricia Bayona',
+  title: 'Chat',
   description: "Ask anything about Patricia Bayona's experience, case studies, and approach to product and UX.",
 }
 

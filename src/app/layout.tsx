@@ -33,25 +33,25 @@ const siteUrl =
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Patricia Bayona — Product Manager & UX Lead',
+    default: 'Patricia Bayona — Senior Product Manager · B2B Platforms · UX & AI',
     template: '%s — Patricia Bayona',
   },
   description:
-    'Portfolio of Patricia Bayona Bultó — Product Manager and UX Lead with 10+ years building digital products from 0 to 1. Formerly VP of UX at LINK Mobility and Co-Founder at Alqua.',
+    "Portfolio of Patricia Bayona Bultó — Senior Product Manager who takes B2B products from zero to scale. Built LINK Mobility's MyLINK portal (25,700+ users, 6 markets) and co-founded Alqua (2M€+ raised).",
   openGraph: {
     type: 'website',
     locale: 'en_US',
     siteName: 'Patricia Bayona',
-    title: 'Patricia Bayona — Product Manager & UX Lead',
+    title: 'Patricia Bayona — Senior Product Manager · B2B Platforms · UX & AI',
     description:
-      'Portfolio of Patricia Bayona Bultó — Product Manager and UX Lead with 10+ years building digital products from 0 to 1. Formerly VP of UX at LINK Mobility and Co-Founder at Alqua.',
-    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'Patricia Bayona — Product Manager & UX Lead' }],
+      "Portfolio of Patricia Bayona Bultó — Senior Product Manager who takes B2B products from zero to scale. Built LINK Mobility's MyLINK portal (25,700+ users, 6 markets) and co-founded Alqua (2M€+ raised).",
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'Patricia Bayona — Senior Product Manager · B2B Platforms · UX & AI' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Patricia Bayona — Product Manager & UX Lead',
+    title: 'Patricia Bayona — Senior Product Manager · B2B Platforms · UX & AI',
     description:
-      'Portfolio of Patricia Bayona Bultó — Product Manager and UX Lead with 10+ years building digital products from 0 to 1.',
+      "Portfolio of Patricia Bayona Bultó — Senior Product Manager who takes B2B products from zero to scale. Built LINK Mobility's MyLINK portal (25,700+ users, 6 markets) and co-founded Alqua (2M€+ raised).",
     images: ['/opengraph-image'],
   },
 }

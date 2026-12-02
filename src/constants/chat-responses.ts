@@ -223,7 +223,7 @@ The moment she knew it was working: *"A sales manager told me they hadn't needed
   },
   {
     keywords: ['about', 'background', 'who is', 'tell me about', 'experience', 'career', 'biography'],
-    response: `Patricia Bayona Bultó is a Product Manager and UX Lead with 10+ years of experience building digital products.
+    response: `Patricia Bayona Bultó is a Senior Product Manager (B2B Platforms · UX & AI) with 10+ years of experience building digital products.
 
 **Career overview:**
 • **2021 – Present:** VP of UX & Product Manager at LINK Mobility (Oslo-listed CPaaS, ~700 people, 50,000+ customers). Leading the MyLINK Portal platform, building the UX function from scratch, and running global go-to-market initiatives.
@@ -240,7 +240,7 @@ You can see her full work at the [cases page](/cases) or [learn more about her](
     keywords: ['contact', 'reach', 'email', 'available', 'get in touch', 'hire her'],
     response: `You can reach Patricia through the contact page of this portfolio.
 
-She's currently based in Europe and open to conversations about senior PM/UX Lead roles — particularly in B2B SaaS, CPaaS, or scaling tech companies, remote or hybrid.
+She's currently based in Europe and open to conversations about Senior and Lead Product Manager roles — particularly in B2B SaaS, CPaaS, or scaling tech companies, remote or hybrid.
 
 Head to the [contact page](/contact) for her details.`,
   },

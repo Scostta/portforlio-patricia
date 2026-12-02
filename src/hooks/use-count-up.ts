@@ -1,5 +1,5 @@
 'use client'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 
 type UseCountUpOptions = {
   target: number
@@ -8,9 +8,15 @@ type UseCountUpOptions = {
 }
 
 export function useCountUp({ target, duration = 1500, startOnVisible = true }: UseCountUpOptions) {
-  const [count, setCount] = useState(0)
+  // Start at the final value so server HTML (crawlers, link previews, no-JS) shows the real number.
+  const [count, setCount] = useState(target)
   const ref = useRef<HTMLElement | null>(null)
   const hasAnimated = useRef(false)
+
+  // Once hydrated, reset to 0 before the first paint so the count-up animation still plays.
+  useLayoutEffect(() => {
+    if (startOnVisible && !hasAnimated.current) setCount(0)
+  }, [startOnVisible])
 
   useEffect(() => {
     const el = ref.current

@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og'
 
 export const runtime = 'edge'
-export const alt = 'Patricia Bayona — Product Manager & UX Lead'
+export const alt = 'Patricia Bayona — Senior Product Manager · B2B Platforms · UX & AI'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
@@ -126,7 +126,7 @@ export default async function Image() {
                 display: 'flex',
               }}
             >
-              Product Manager & UX Lead
+              Senior Product Manager · B2B Platforms · UX & AI
             </div>
             <div
               style={{

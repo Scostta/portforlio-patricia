@@ -4,6 +4,6 @@ export const LOOKING_FOR = [
   'Remote-first in Europe, open to the occasional office if it makes sense.',
 ] as const
 
-export const AVAIL_TAGS = ['PM / Product Lead', 'UX Lead / Head of UX', 'Remote Europe', 'Hybrid OK'] as const
+export const AVAIL_TAGS = ['Senior Product Manager', 'Lead Product Manager', 'Remote Europe', 'Hybrid · Málaga, Seville, Cádiz'] as const
 
 export const CALL_PERKS = ['45-min intro call', 'No agenda required', 'Via Google Meet'] as const
