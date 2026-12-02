@@ -156,7 +156,7 @@ export function Nav() {
 
           {/* Footer tag */}
           <p className="mt-auto pt-10 text-xs text-ink-tertiary">
-            Patricia Bayona Bultó &nbsp;·&nbsp; Product &amp; Design Leader
+            Patricia Bayona Bultó &nbsp;·&nbsp; Senior Product Manager
           </p>
         </div>
       </div>
