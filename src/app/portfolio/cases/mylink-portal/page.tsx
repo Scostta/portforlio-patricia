@@ -581,7 +581,7 @@ export default function MylinkPortalPage(): ReactElement {
                     I then built a complete UX process from scratch: documented in Confluence, with Figma templates for every project type, with clear definitions of what research meant, how prototypes connected to engineering specs, how feedback loops worked. I invited the more resistant team members to contribute to the process rather than receive it. People defend what they help build.
                   </p>
                   <p>
-                    I also requested that HR run a team dynamics workshop — a structured process to surface how we worked together. Some people left after that. Since then, the team has been remarkably stable — only one departure in five years. That&apos;s a metric too.
+                    Since then, the team has been remarkably stable — only one departure in five years. That&apos;s a metric too.
                   </p>
                 </div>
               </div>
